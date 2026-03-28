@@ -1,0 +1,99 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* HEADER */
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+}
+
+nav a {
+  margin-left: 30px;
+  text-decoration: none;
+  color: black;
+  font-size: 16px;
+}
+
+nav a i {
+  margin-right: 8px;
+}
+
+/* HERO */
+.hero {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 60px;
+}
+
+/* LEFT SIDE */
+.left {
+  width: 50%;
+}
+
+.welcome {
+  border: 2px solid #0f8c9d;
+  padding: 15px;
+  width: 300px;
+  color: #0f8c9d;
+  margin-bottom: 20px;
+}
+
+h1 {
+  font-size: 45px;
+  margin-bottom: 20px;
+}
+
+h1 span {
+  color: #0f8c9d;
+}
+
+h1 b {
+  color: #c57c47;
+}
+
+p {
+  font-size: 16px;
+  margin-bottom: 30px;
+}
+
+p a {
+  color: #0f8c9d;
+  text-decoration: none;
+}
+
+/* BUTTONS */
+.buttons button {
+  padding: 12px 20px;
+  border: none;
+  cursor: pointer;
+  margin-right: 15px;
+  font-size: 16px;
+}
+
+.hire {
+  background: #0f8c9d;
+  color: white;
+  border-radius: 5px;
+}
+
+.project {
+  border: 2px solid #7a5cff;
+  background: transparent;
+  color: #7a5cff;
+  border-radius: 5px;
+}
+
+/* RIGHT SIDE */
+.right {
+  width: 40%;
+  display: flex;
+  justify-content: center;
+}
+
